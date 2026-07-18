@@ -5,10 +5,10 @@
 The original lines are stored in a `List<String>`
 
 **2. What data structure did you use to store the circularly shifted lines (or their indexes)?**
-The circularly shifted lines are stored in a `List<ShiftedLine>` 
+The circularly shifted lines are stored in a `List<ShiftedLine>`. Each ShiftedLine object stores its own original line index as an int. 
 
 **3. What data structure did you use to store the sorted lines (or their indexes)?**
-Sorting is done in an existing `List<ShiftedLine>`
+Sorting is done in an existing `List<ShiftedLine>`. For the Keyword Index, keywords are automatically sorted alphabetically by a TreeMap, and their line numbers are kept in numerical order by a TreeSet
 
 # KWIC (Key Word in Context) System
 
